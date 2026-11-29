@@ -7108,7 +7108,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
   target: {fileID: 1264305148}
-  operation: 0
+  operation: 1
 --- !u!114 &534170904
 MonoBehaviour:
   m_ObjectHideFlags: 2
