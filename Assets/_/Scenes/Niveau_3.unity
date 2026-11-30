@@ -972,13 +972,43 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4060044978675212656, guid: ace2cd880a475044e9272a7c0edbe589, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 27387662}
   m_SourcePrefab: {fileID: 100100000, guid: ace2cd880a475044e9272a7c0edbe589, type: 3}
 --- !u!4 &27387660 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1961213525375793905, guid: ace2cd880a475044e9272a7c0edbe589, type: 3}
   m_PrefabInstance: {fileID: 27387659}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &27387661 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4060044978675212656, guid: ace2cd880a475044e9272a7c0edbe589, type: 3}
+  m_PrefabInstance: {fileID: 27387659}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &27387662
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 27387661}
+  m_Enabled: 0
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d18deb368aaa87542b34921a21be0c41, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &30608513
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9013,9 +9043,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.AnimationAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 27387662}
   stopAnimation: 0
-  clipToPlay: {fileID: 7400000, guid: a438072a41d80c24e9ae6f3605c71783, type: 2}
+  clipToPlay: {fileID: 7400000, guid: 0baa04f00ce67454a929b33376eaa0df, type: 2}
   triggerName: 
 --- !u!114 &382134896
 MonoBehaviour:
