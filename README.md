@@ -6,7 +6,7 @@
 | 1 | 2 | 3 | 4 | 5 |
 | :------------ | :------------ | :------------ | :------------ | :------------ |
 | [Ramasser bouteille](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-bottle-glass-hit-4-580256/) | [Briser bouteille](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-bottle-break-39916/) | [Cristal](https://pixabay.com/sound-effects/film-special-effects-shimmering-object-79354/) | [Cliquer](https://pixabay.com/sound-effects/film-special-effects-button-ui-sound-effect-395762/) | [Bois](https://pixabay.com/sound-effects/film-special-effects-wood-crack-1-105890/) |
-| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
+| [Utiliser cristal](https://pixabay.com/sound-effects/film-special-effects-sacred-rune-lock-holy-magic-seal-activation-533277/) | [Ramasser cristal](https://pixabay.com/sound-effects/film-special-effects-shine-1-268902/) | [Ouvrir cachette](https://pixabay.com/sound-effects/opening-door-sfx-454240/) | [Fermer cachette](https://pixabay.com/sound-effects/household-door-shut-586825/) | [Déposer objet](https://pixabay.com/sound-effects/film-special-effects-put-item-83043/) |
 | [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
 | [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
 | [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
