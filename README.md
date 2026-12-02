@@ -9,7 +9,7 @@
 - Interagir avec l'interface : Souris
 
 ## Jouer
-[Itch.io]()
+[Itch.io](itch.io)
 
 ## Crédits
 
