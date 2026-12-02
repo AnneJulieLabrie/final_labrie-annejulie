@@ -8,6 +8,9 @@
 - Interagir avec un objet : E
 - Interagir avec l'interface : Souris
 
+## Jouer
+[Itch.io]()
+
 ## Crédits
 
 ### Audios
