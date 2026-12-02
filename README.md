@@ -3,6 +3,14 @@
 ## Crédits
 
 ### Audios
+| Column 1 | Column 2 | Column 3 | Column 4 | Column 5 |
+| :------------ | :------------ | :------------ | :------------ | :------------ |
+| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
+| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
+| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
+| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
+| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
+| [Nom]() | [Nom]() | [Nom]() | [Nom]() | [Nom]() |
 
 ### Fonts
 - [Megrim](https://fonts.google.com/specimen/Megrim?preview.text=Prodos%C3%ADa&specimen.preview.text=Prodos%C3%ADa&categoryFilters=Feeling:%2FExpressive%2FFuturistic&preview.script=Latn)
