@@ -1,5 +1,16 @@
 # Projet final interactivité ludique, automne 2026
 
+## Concept
+
+
+## Commandes
+- Se déplacer : WASD
+- Interagir avec un objet : E
+- Interagir avec l'interface : Souris
+
+## Jouer
+[Itch.io](itch.io)
+
 ## Crédits
 
 ### Audios
