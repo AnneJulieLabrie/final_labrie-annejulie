@@ -1,5 +1,19 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!244 &-4816301652791786889
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: a5b1911abb1880b43854df705f17f2ea
+  m_EffectName: Attenuation
+  m_MixLevel: 8bc337ed8d21d21419dff5de10048610
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!243 &-531940572746237364
 AudioMixerGroupController:
   m_ObjectHideFlags: 0
@@ -15,6 +29,25 @@ AudioMixerGroupController:
   m_Send: 00000000000000000000000000000000
   m_Effects:
   - {fileID: 6697115773540122884}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
+--- !u!243 &-65723465586490889
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Low
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 5d46c68c31620c947a3b54027eeb526a
+  m_Children: []
+  m_Volume: 938177856669d574797e867832ce61d5
+  m_Pitch: 49465a6597e33c040bc16e18194567d2
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -4816301652791786889}
   m_UserColorIndex: 0
   m_Mute: 0
   m_Solo: 0
@@ -40,6 +73,7 @@ AudioMixerController:
     - 688481ecaead6db4192b63828cd973f2
     - 6740c21c5e0de784fb4fef6ec6568204
     - 02df304f6f2ca7d4bb90ecb6054e1988
+    - 5d46c68c31620c947a3b54027eeb526a
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -55,6 +89,7 @@ AudioMixerGroupController:
   m_Children:
   - {fileID: -531940572746237364}
   - {fileID: 6190689735208032576}
+  - {fileID: -65723465586490889}
   m_Volume: 796e1c817464b5c43a8f745bbdf0aa54
   m_Pitch: c5ab9e2080d2e74459f3c4d33d722b77
   m_Send: 00000000000000000000000000000000
@@ -89,6 +124,7 @@ AudioMixerSnapshotController:
   m_SnapshotID: 3c786c31fc0b00e479b473d5aace0d62
   m_FloatValues:
     796e1c817464b5c43a8f745bbdf0aa54: -5
+    938177856669d574797e867832ce61d5: 5
     c6dd0f967642e5144bea491489d5217c: -9.833286
     6729d22f0be58954a90cb42966cbcbbf: 2
   m_TransitionOverrides: {}
