@@ -240,7 +240,7 @@ ParticleSystem:
   startDelay:
     serializedVersion: 2
     minMaxState: 0
-    scalar: 2
+    scalar: 0
     minScalar: 0
     maxCurve:
       serializedVersion: 2
@@ -5134,7 +5134,7 @@ ParticleSystem:
   startDelay:
     serializedVersion: 2
     minMaxState: 0
-    scalar: 2
+    scalar: 0
     minScalar: 0
     maxCurve:
       serializedVersion: 2
@@ -11271,7 +11271,7 @@ MonoBehaviour:
   - {fileID: 1284601626}
   - {fileID: 1284601625}
   exitActions: []
-  holdTime: 7
+  holdTime: 5
   afterTrigger: 3
   debugLogging: 1
   showHintMaterial: 0
