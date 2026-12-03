@@ -9,7 +9,7 @@
 - Interagir avec l'interface : Souris
 
 ## Jouer
-[Itch.io](https://itch.io/)
+[Itch.io](https://annejulielabrie.itch.io/kleftis/)
 
 ## Crédits
 
