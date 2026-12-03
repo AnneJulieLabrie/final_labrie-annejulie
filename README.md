@@ -31,6 +31,7 @@
 - [Œil fermé](https://www.flaticon.com/free-icon/eyebrow_9726597?term=eye&page=1&position=29&origin=search&related_id=9726597)
 - [Œil ouvert](https://www.flaticon.com/free-icon/view_2874802?term=eye&page=1&position=34&origin=search&related_id=2874802)
 - [Particules](https://kenney.nl/assets/particle-pack)
+- [Curseur](https://kenney.nl/assets/cursor-pack)
 
 ### Scripts
 - [Ouvrir un lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2)
