@@ -5,7 +5,7 @@
 
 ## Commandes
 - Se déplacer : WASD
-- Interagir avec un objet : E
+- Interagir avec un objet : E et F
 - Interagir avec l'interface : Souris
 
 ## Jouer
