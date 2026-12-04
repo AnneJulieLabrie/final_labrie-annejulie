@@ -32,6 +32,7 @@
 - [Œil ouvert](https://www.flaticon.com/free-icon/view_2874802?term=eye&page=1&position=34&origin=search&related_id=2874802)
 - [Particules](https://kenney.nl/assets/particle-pack)
 - [Curseur](https://kenney.nl/assets/cursor-pack)
+- [Icône](https://kenney.nl/assets/game-icons)
 
 ### Scripts
 - [Ouvrir un lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2)
