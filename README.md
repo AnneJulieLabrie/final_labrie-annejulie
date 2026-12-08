@@ -24,7 +24,7 @@
 | [Accueil](https://pixabay.com/fr/sound-effects/musical-mysterious-drone-pad-in-perfect-loop-257593/) | [Fin](https://pixabay.com/sound-effects/film-special-effects-forgotten-cave-159880/) | [Victoire](https://pixabay.com/fr/music/sc%C3%A8ne-dhorreur-mysterious-fantasy-background-499638/) | [Tutoriel](https://pixabay.com/sound-effects/nature-night-sounds-august-54695/) | |
 
 ### Fonts
-- [Megrim](https://fonts.google.com/specimen/Megrim?preview.text=Prodos%C3%ADa&specimen.preview.text=Prodos%C3%ADa&categoryFilters=Feeling:%2FExpressive%2FFuturistic&preview.script=Latn)
+- [Almendra SC](https://fonts.google.com/specimen/Almendra+SC?preview.script=Latn)
 - [IM Fell Great Primer SC](https://fonts.google.com/specimen/IM+Fell+Great+Primer+SC?categoryFilters=Feeling:%2FExpressive%2FVintage&preview.script=Latn)
 
 ### Images 
