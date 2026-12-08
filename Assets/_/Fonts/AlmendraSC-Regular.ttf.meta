@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: cffc83eba45112544bac1e13b3ae5031
+guid: 19b9baf594a292344bd65e8e4d6ab936
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Megrim
+  - Almendra SC
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
