@@ -45,5 +45,11 @@
 | Squeak Metal PS-006 | Audio | AudioPapkin | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-squeak-metal-ps-006-389400/) |
 | Birthday Party Horn | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-birthday-party-horn-250238/) |
 | Mysterious Drone Pad (in perfect loop) | Audio | Liecio | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/musical-mysterious-drone-pad-in-perfect-loop-257593/) |
+| bottle break | Audio | DeezSoundzTho (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-bottle-break-39916/) |
+| Shine 1 | Audio | BenKirb | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-shine-1-268902/) |
+| crank | Audio | genel (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-crank-77232/) |
+| Squeak Metal PS-022 | Audio | AudioPapkin | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-squeak-metal-ps-022-389418/) |
+| Dark Dystopia | Audio | Dark_ | Pixabay Content License | [Lien](https://pixabay.com/fr/music/ambiant-dark-dystopia-594821/) |
+| Forgotten Cave | Audio | mavopix | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-forgotten-cave-159880/) |
 
 |  | Audio |  | Pixabay Content License | [Lien]() |
