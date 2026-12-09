@@ -17,11 +17,6 @@
 - [Almendra SC](https://fonts.google.com/specimen/Almendra+SC?preview.script=Latn)
 - [IM Fell Great Primer SC](https://fonts.google.com/specimen/IM+Fell+Great+Primer+SC?categoryFilters=Feeling:%2FExpressive%2FVintage&preview.script=Latn)
 
-### Images 
-- [Particules](https://kenney.nl/assets/particle-pack)
-- [Curseur](https://kenney.nl/assets/cursor-pack)
-- [Icône](https://kenney.nl/assets/game-icons)
-
 ### Scripts
 - [Ouvrir un lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2)
 
@@ -59,5 +54,5 @@
 | New Notification 08 | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-new-notification-08-352461/) |
 | Particle Pack | VFX | Kenney | CC0 | [Lien](https://kenney.nl/assets/particle-pack) |
 | Cursor Pack | 2D | Kenney | CC0 | [Lien](https://kenney.nl/assets/cursor-pack) |
-| Game Icons |  | Kenney | CC0 | [Lien](https://kenney.nl/assets/game-icons) |
+| Game Icons | 2D | Kenney | CC0 | [Lien](https://kenney.nl/assets/game-icons) |
 |  |  |  |  | [Lien]() |
