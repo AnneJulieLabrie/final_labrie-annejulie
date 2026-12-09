@@ -57,5 +57,11 @@
 | Paper | Audio | Juandamb (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-paper-98966/) |
 | SEWERS | Audio | Mlvr | Pixabay Content License | [Lien](https://pixabay.com/fr/music/ambiant-sewers-592615/) |
 | Mysterious Fantasy Background | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/fr/music/sc%C3%A8ne-dhorreur-mysterious-fantasy-background-499638/) |
+| Button UI Sound Effect | Audio | Emilianodleon | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-button-ui-sound-effect-395762/) |
+| Door Shut | Audio | SpyderST | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/household-door-shut-586825/) |
+| Squeak Metal PS-027 | Audio | AudioPapkin | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/squeak-metal-ps-027-389425/) |
+| Heavy Door Unlocking | Audio | DRAGON-STUDIO | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-heavy-door-unlocking-515258/) |
+| DRONE - Unsettling Feeling - Creepy Ambient Background | Audio | Fronbondi_Skegs | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-drone-unsettling-feeling-creepy-ambient-background-527676/) |
+| Night Sounds August | Audio | kojibo (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/nature-night-sounds-august-54695/) |
 
 |  | Audio |  | Pixabay Content License | [Lien]() |
