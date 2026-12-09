@@ -1,7 +1,7 @@
 # Projet final interactivité ludique, automne 2026
 
 ## Concept
-
+Une mystérieuse marchante vous commissionne afin de récupérer un objet volé. Traversez divers niveau sans vous faire détecter par les ennemis et résolvez des casse-têtes pour y arriver.
 
 ## Commandes
 - Se déplacer : WASD
