@@ -18,8 +18,6 @@
 - [IM Fell Great Primer SC](https://fonts.google.com/specimen/IM+Fell+Great+Primer+SC?categoryFilters=Feeling:%2FExpressive%2FVintage&preview.script=Latn)
 
 ### Images 
-- [Œil fermé](https://www.flaticon.com/free-icon/eyebrow_9726597?term=eye&page=1&position=29&origin=search&related_id=9726597)
-- [Œil ouvert](https://www.flaticon.com/free-icon/view_2874802?term=eye&page=1&position=34&origin=search&related_id=2874802)
 - [Particules](https://kenney.nl/assets/particle-pack)
 - [Curseur](https://kenney.nl/assets/cursor-pack)
 - [Icône](https://kenney.nl/assets/game-icons)
@@ -59,3 +57,4 @@
 | Wood Door Slam | Audio | MootMcnoodles (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/household-wood-door-slam-46791/) |
 | Creepy Whistles | Audio | Aandrej3 (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/horreur-creepy-whistles-66703/) |
 | New Notification 08 | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-new-notification-08-352461/) |
+|  |  |  | CC0 | [Lien]() |
