@@ -51,5 +51,11 @@
 | Squeak Metal PS-022 | Audio | AudioPapkin | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-squeak-metal-ps-022-389418/) |
 | Dark Dystopia | Audio | Dark_ | Pixabay Content License | [Lien](https://pixabay.com/fr/music/ambiant-dark-dystopia-594821/) |
 | Forgotten Cave | Audio | mavopix | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-forgotten-cave-159880/) |
+| Shimmering Object | Audio | freesound_community | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-shimmering-object-79354/) |
+| Opening Door SFX | Audio | DRAGON-STUDIO | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/opening-door-sfx-454240/) |
+| Item Pickup | Audio | UGILA (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-item-pickup-37089/) |
+| Paper | Audio | Juandamb (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-paper-98966/) |
+| SEWERS | Audio | Mlvr | Pixabay Content License | [Lien](https://pixabay.com/fr/music/ambiant-sewers-592615/) |
+| Mysterious Fantasy Background | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/fr/music/sc%C3%A8ne-dhorreur-mysterious-fantasy-background-499638/) |
 
 |  | Audio |  | Pixabay Content License | [Lien]() |
