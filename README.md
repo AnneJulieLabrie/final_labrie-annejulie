@@ -57,4 +57,7 @@
 | Wood Door Slam | Audio | MootMcnoodles (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/household-wood-door-slam-46791/) |
 | Creepy Whistles | Audio | Aandrej3 (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/horreur-creepy-whistles-66703/) |
 | New Notification 08 | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-new-notification-08-352461/) |
-|  |  |  | CC0 | [Lien]() |
+| Particle Pack | VFX | Kenney | CC0 | [Lien](https://kenney.nl/assets/particle-pack) |
+| Cursor Pack | 2D | Kenney | CC0 | [Lien](https://kenney.nl/assets/cursor-pack) |
+| Game Icons |  | Kenney | CC0 | [Lien](https://kenney.nl/assets/game-icons) |
+|  |  |  |  | [Lien]() |
