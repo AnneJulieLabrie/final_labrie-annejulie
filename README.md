@@ -13,9 +13,6 @@
 
 ## Crédits
 
-### Scripts
-- [Ouvrir un lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2)
-
 | Asset | Type | Auteur | Licence | Source |
 | :------------ | :------------ | :------------ | :------------ | :------------ |
 | Bottle Glass Hit 4 | Audio | SoundReality | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-bottle-glass-hit-4-580256/) |
@@ -53,5 +50,5 @@
 | Game Icons | 2D | Kenney | CC0 | [Lien](https://kenney.nl/assets/game-icons) |
 | Almendra SC | Police | Ana Sanfelippo | SIL OPEN FONT LICENSE Version 1.1 | [Lien](https://fonts.google.com/specimen/Almendra+SC?preview.script=Latn) |
 | IM Fell Great Primer SC | Police | Igino Marini | SIL OPEN FONT LICENSE Version 1.1 | [Lien](https://fonts.google.com/specimen/IM+Fell+Great+Primer+SC?categoryFilters=Feeling:%2FExpressive%2FVintage&preview.script=Latn) |
-
+| Ouvrir un lien | Script | Happy-Zomby |  | [Lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2) |
 
