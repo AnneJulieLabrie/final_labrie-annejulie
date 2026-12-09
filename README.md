@@ -39,5 +39,11 @@
 
 | Asset | Type | Auteur | Licence | Source |
 | :------------ | :------------ | :------------ | :------------ | :------------ |
-| Bottle Glass Hit 4 | Audio | SoundReality | Pixabay Content License | [Source](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-bottle-glass-hit-4-580256/) |
-|  |  |  |  | [Source]() |
+| Bottle Glass Hit 4 | Audio | SoundReality | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/films-et-effets-sp%C3%A9ciaux-bottle-glass-hit-4-580256/) |
+| Sacred Rune Lock – Holy Magic Seal Activation | Audio | TommasoMotteran | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-sacred-rune-lock-holy-magic-seal-activation-533277/) |
+| Water in Sewer 2 | Audio | SJM62 (Freesound) | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/nature-water-in-sewer-2-34837/) |
+| Squeak Metal PS-006 | Audio | AudioPapkin | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-squeak-metal-ps-006-389400/) |
+| Birthday Party Horn | Audio | Universfield | Pixabay Content License | [Lien](https://pixabay.com/sound-effects/film-special-effects-birthday-party-horn-250238/) |
+| Mysterious Drone Pad (in perfect loop) | Audio | Liecio | Pixabay Content License | [Lien](https://pixabay.com/fr/sound-effects/musical-mysterious-drone-pad-in-perfect-loop-257593/) |
+
+|  | Audio |  | Pixabay Content License | [Lien]() |
