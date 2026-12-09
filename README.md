@@ -13,10 +13,6 @@
 
 ## Crédits
 
-### Fonts
-- [Almendra SC](https://fonts.google.com/specimen/Almendra+SC?preview.script=Latn)
-- [IM Fell Great Primer SC](https://fonts.google.com/specimen/IM+Fell+Great+Primer+SC?categoryFilters=Feeling:%2FExpressive%2FVintage&preview.script=Latn)
-
 ### Scripts
 - [Ouvrir un lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2)
 
@@ -55,4 +51,7 @@
 | Particle Pack | VFX | Kenney | CC0 | [Lien](https://kenney.nl/assets/particle-pack) |
 | Cursor Pack | 2D | Kenney | CC0 | [Lien](https://kenney.nl/assets/cursor-pack) |
 | Game Icons | 2D | Kenney | CC0 | [Lien](https://kenney.nl/assets/game-icons) |
-|  |  |  |  | [Lien]() |
+| Almendra SC | Police | Ana Sanfelippo | SIL OPEN FONT LICENSE Version 1.1 | [Lien](https://fonts.google.com/specimen/Almendra+SC?preview.script=Latn) |
+| IM Fell Great Primer SC | Police | Igino Marini | SIL OPEN FONT LICENSE Version 1.1 | [Lien](https://fonts.google.com/specimen/IM+Fell+Great+Primer+SC?categoryFilters=Feeling:%2FExpressive%2FVintage&preview.script=Latn) |
+
+
