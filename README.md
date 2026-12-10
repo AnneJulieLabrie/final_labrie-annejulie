@@ -53,3 +53,5 @@ Une mystérieuse marchante vous commissionne afin de récupérer un objet volé.
 | Ouvrir un lien | Script | Happy-Zomby |  | [Lien](https://discussions.unity.com/t/use-a-button-to-open-a-web-browser/173371/2) |
 | Parchemin texture | Image | ChrisFiedler |Pixabay Content License  | [Lien](https://pixabay.com/photos/paper-old-texture-parchment-1074131/) |
 | Papier texture | Image | Dan Cristian Pădureț | Pexels license | [Lien](https://www.pexels.com/fr-fr/photo/sale-texture-retro-vintage-5102226/) |
+| POLYGON - Adventure Pack | 3D Pack | Synty Studios | Humble Bundle Licence | [Lien](https://assetstore.unity.com/packages/3d/environments/fantasy/polygon-adventure-pack-art-by-synty-80585?srsltid=AY6E9620Sqx6gSTkPmyPxDl8wm72N3UOc3_2Oh8TfcjhRrHae7L_TlMc) |
+| POLYGON - Knights Pack | 3D Pack | Synty Studios | Humble Bundle Licence | [Lien](https://syntystore.com/products/polygon-knights-pack?srsltid=AY6E9602XNef1cXwxPguwftRTG4cW7nMIm0G-eJ5Qi4WGhH_aCGIxLNH) |
